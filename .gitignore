@@ -1,0 +1,103 @@
+# =========================
+# Logs
+# =========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =========================
+# Node.js / Frontend
+# =========================
+node_modules/
+dist/
+dist-ssr/
+build/
+.output/
+.vinxi/
+.tanstack/
+.nitro/
+
+# Package Managers
+.pnpm-store/
+.npm/
+.yarn/
+
+# Environment Files
+.env
+.env.*
+*.local
+
+# =========================
+# Angular
+# =========================
+.angular/
+frontend/.angular/
+
+# =========================
+# Java / Maven / Spring Boot
+# =========================
+target/
+backend/target/
+
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven Wrapper Logs
+.mvn/
+
+# =========================
+# IDEs
+# =========================
+.vscode/*
+!.vscode/extensions.json
+
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+out/
+
+# =========================
+# Operating System Files
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Windows
+# =========================
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =========================
+# Temporary Files
+# =========================
+tmp/
+temp/
+.cache/
+
+# =========================
+# Coverage Reports
+# =========================
+coverage/
+.nyc_output/
+
+# =========================
+# Lovable
+# =========================
+.lovable/cache/
