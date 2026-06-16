@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Solar Plant Monitoring & Maintenance Management
 
 Full-stack scaffold. Two independent projects:
@@ -90,3 +91,7 @@ GET  /api/users/role/{ADMIN|MANAGER|TECHNICIAN|PLANT_OWNER}
   for your deployment origin.
 - H2 in-memory is reset on every restart. Switch the datasource to file
   mode (`jdbc:h2:file:./data/solardb`) or Postgres for persistence.
+=======
+# solar
+solar project
+>>>>>>> a280a3d3adc6d3697b7fbb71f321ec338d911b32
